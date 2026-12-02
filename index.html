@@ -17,7 +17,7 @@
   <header>
     <!--Creating navigation links for the site-->
     <nav aria-label="Main navigation">
-      <a class="brand" href="#home">Team Awesomecats</a>
+      <a class="brand" href="#home">AwesomeCats Portfolio</a>
 
       <div class="nav-links">
         <a href="#home">Home</a>
@@ -26,28 +26,25 @@
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
+         <!--Setting up the button to access dark mode-->
+        <button id="toggle-button" type="button">Light Mode</button>
       </div>
-
-      <!--Setting up the button to access dark mode-->
-      <button id="theme-button" type="button">
-        Dark mode
-      </button>
     </nav>
   </header>
-
   <main>
 
 
     <!--Home Section-->
     <section id="home">
-      <p class="studentprofile">UMass Boston . Student Portfolio</p>
-
-      <h1>Team Awesomecats</h1>
-
-      <p class="intro">
-        We are information technology students developing skills in
-        web development, programming, and databases.
-      </p>
+      <div class="home-title">
+        <h1>AwesomeCats</h1>
+        <p class="intro">
+          Students developing skills in programming, web design, and software infrastructure
+        </p>
+      </div>
+      
+      <!--Button to view our projects-->
+      <a class="button-link" href="#projects">View our Projects</a>
 
         <!--I wanted 2 circles at the top of the page with our photos, so I used chatGPT to help with this. It also helped in the css 
         page to make the circles.-->
@@ -61,7 +58,6 @@
           >
           <p><strong>Ryan Leotti</strong></p>
         </figure>
-
         <figure>
           <img
             src="images/stephnie-profile.jpg"
@@ -72,15 +68,13 @@
           <p><strong>Stephanie Ha</strong></p>
         </figure>
       </div>
-      <!--Button to view our projects-->
-      <a class="button-link" href="#projects">View our projects</a>
     </section>
 
 
 
     <!-- About Section -->
     <section id="about">
-      <h2>About us</h2>
+      <h2>About Us</h2>
 
       <div class="about-row">
         <article class="about-card">
@@ -96,10 +90,12 @@
         </article>
 
         <article class="about-card">
-          <h3>Stephani Ha</h3>
+          <h3>Stephanie Ha</h3>
 
           <p>
-            Need Stephanie to fill in
+            I am a student at UMass Boston studying Computer Science. I have project experience in
+            designing Backend Systems and using Cloud Infrastructure tools. I am working towards my goal in 
+            becoming a Site Reliability Engineer or somewhere in DevOps. 
           </p>
         </article>
       </div>
@@ -153,16 +149,23 @@
     <!--Skills Section-->
     <section id="skills">
       <h2>Skills</h2>
-
+      <div class="skills-proficiency-levels">
+        <h4 class="beginner"></h4>
+        <h4 class="intermediate"></h4>
+        <h4 class="advanced"></h4>
+      </div>
       <ul class="skills-list">
+        <!--Ryans and Stephs Skills (at least 5)-->
+        <li class="beginner">System Design</li>
         <li>HTML</li>
         <li>CSS</li>
         <li>JavaScript</li>
         <li>SQL</li>
         <li>Python</li>
         <li>Network troubleshooting</li>
-
-        <!--Need to add Stephs skills-->
+        <li class="intermediate">Golang</li>
+        <li class="intermediate">C/C++</li>
+        <li class="intermediate">Operating Systems</li>
       </ul>
     </section>
 
@@ -170,16 +173,16 @@
 
     <!-- Experience Section-->
     <section id="experience">
-      <h2>Education and experience</h2>
+      <h2>Education and Experience</h2>
 
       <table>
 
         <thead>
           <tr>
-            <th scope="col">Where</th>
-            <th scope="col">Role or degree</th>
-            <th scope="col">Dates</th>
-            <th scope="col">What you did</th>
+            <th scope="col">Location</th>
+            <th scope="col">Position</th>
+            <th scope="col">Date</th>
+            <th scope="col">Experience</th>
           </tr>
         </thead>
 
@@ -187,7 +190,7 @@
           <tr>
             <td>Ryan Leotti - UMass Boston</td>
             <td>Information Technology student</td>
-            <td>2026-Present</td>
+            <td>2026 - Present</td>
             <td>
               Study web development, scripting, and databases.
             </td>
@@ -196,24 +199,24 @@
           <tr>
             <td>Ryan Leotti - Granite Telecommunications</td>
             <td>NOC Level 1 Technician</td>
-            <td>April 2024-February 2026</td>
+            <td>April 2024 - February 2026</td>
             <td>
               Troubleshot network equipment and connectivity issues.
             </td>
           </tr>
 
           <tr>
-            <td>Stephanie Ha - blank</td>
-            <td>blanke</td>
-            <td>blank</td>
-            <td>blank</td>
+            <td>Stephanie Ha - UMass Boston</td>
+            <td>Computer Science Student</td>
+            <td>September 2023 - Present</td>
+            <td>Study software development, languages, and AGILE/SCRUM</td>
           </tr>
 
           <tr>
-            <td>Stephanie Ha</td>
-            <td>blank</td>
-            <td>blank</td>
-            <td>blank</td>
+            <td>Stephanie Ha - Target</td>
+            <td>Target Licensed Starbucks Barista</td>
+            <td>March 2026 - Present</td>
+            <td>Retail, Customer and Food Service</td>
           </tr>
         </tbody>
       </table>
@@ -267,7 +270,7 @@
 
   <!--Footer-->
   <footer>
-    <p>&copy; <span id="year"></span>Awesomecats - Ryan Leotti &amp; Stephanie Ha</p>
+    <p>&copy; <span id="year"></span>AwesomeCats - Ryan Leotti &amp; Stephanie Ha</p>
 
     <a href="https://www.umb.edu/">UMass Boston</a>
   </footer>

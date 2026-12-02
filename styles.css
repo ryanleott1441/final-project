@@ -8,9 +8,9 @@
 /* This contains all visible contnet, setting the background, text color and font */
 body {
   margin: 0;
-  background-color: #f3f6fb;
-  color: #1e293b;
-  font-family: Arial;
+  background-color: #0e1111;
+  color: #eefcff;
+  font-family: 'Work Sans', sans-serif;
   font-size: 16px;
 }
 
@@ -25,16 +25,20 @@ main {
 /* For each section, wanted it to have some room and have a nice dividing line*/
 section {
   padding: 48px 0;
-  border-bottom: 1px solid #cbd5e1;
+  border-bottom: 1px solid #232b2b;
+}
+
+section h2 {
+  font-size: 35px;
 }
 
 /* Setting default color for the links and when hovering */
 a {
-  color: #1d4ed8;
+  color: #cadfe3;
 }
 
 a:hover {
-  color: #071851;
+  color: #eefcff;
   text-decoration-thickness: 3px;
 }
 
@@ -43,12 +47,10 @@ a:hover {
 button,
 .button-link {
   display: inline-block;
-  padding: 10px 16px;
-  border: 2px solid #1d4ed8;
-  border-radius: 8px;
-  background-color: #1d4ed8;
-  color: #ffffff;
-  font: inherit;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #1d68d8;
+  color: #eefcff;
   font-weight: bold;
   text-align: center;
   text-decoration: none;
@@ -58,38 +60,48 @@ button,
 button:hover,
 .button-link:hover {
   border-color: #071851;
-  background-color: #071851;
-  color: #ffffff;
+  background-color: #0f3976;
 }
 
+#toggle-button {
+  background-color: #232b2b;
+}
 
-
-
+#toggle-button:hover {
+  background-color: #eefcff;
+  border-color: #232b2b;
+  color: #232b2b;
+  transition-duration: background-color 3s ease, color 3s ease; 
+}
 
 /* Header and navigation */
 
+.brand {
+  text-decoration: none;
+  font-size: 20px;
+}
+
 header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #cbd5e1; /* Creates a nice line that seperates header from body */
+  border-bottom: 1px solid #232b2b; /* Creates a nice line that seperates header from body */
 }
 
 /* I got most of this right but did use a bit of chatGPT to make sure i had the top 4 in nav right */
 nav {
+  
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
   gap: 20px;
-  max-width: 1100px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 20px 24px;
 }
 
-
 /* I also wanted my links to look better and needed a nice way to do that so chatGPT helped here as well*/
 .nav-links {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center; 
+  justify-content: space-between;
   gap: 14px;
 }
 
@@ -98,9 +110,6 @@ nav {
   text-decoration: none;
 }
 
-.nav-links a:hover {
-  text-decoration: underline;
-}
 
 
 
@@ -111,37 +120,49 @@ nav {
 
 #home {
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
 }
 
-.studentprofile {
-  color: #1d4ed8;
-  font-weight: bold;
+.home-title {
+  display: flex; 
+  text-align: left; 
+  font-size: 40px; 
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 0px;
+}
+
+.home-title h1 {
+  margin: 0;
 }
 
 .intro {
-  max-width: 650px;
-  margin: 20px auto;
-  font-size: 20px;
+  max-width: 500px; 
+  color: #1d68d8;
+  font-size: 25px;
+  margin: 0;
 }
 
 .profiles {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
-  gap: 32px;
-  margin: 28px 0;
+  margin: 60px 0 28px;
+  color: #1c71f1;
 }
 
-
-figure {
-  margin: 10;
-}
-
+/*
+Boxshadow used from https://getcssscan.com/css-box-shadow-examples - stephanie
+*/
 .profiles img {
   display: block;
-  width: 180px;
-  height: 180px;
-  border: 4px solid #1d4ed8;
+  width: 250px;
+  height: 250px;
+  border: 4px;
+  box-shadow: #1c71f1 0px 3px 0px 1px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -159,17 +180,18 @@ figure {
 .about-card {
   flex: 1 1 300px;
   min-width: 0;
-  padding: 24px;
-  border: 1px solid #cbd5e1;
-  border-radius: 12px;
-  background-color: #ffffff;
+  margin: 20px 0; 
 }
-
 .about-card h3 {
-  margin-top: 0;
+  font-size: 25px; 
+  color: #1c71f1;
 }
-
-
+.about-card p {
+  font-size: 18px; 
+  color: #92a8b9;
+  max-width: 400px;
+  line-height: 1.5;
+}
 
 /* Project filters and cards */
 
@@ -250,11 +272,46 @@ figure {
 /* Overall skills */
 
 .skills-list {
+  list-style-type: none; 
+  padding: 0;
+  margin: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 12px 32px;
-  padding-left: 24px;
 }
+.skills-list li {
+  color: #414a4c;
+  font-size: 16px;
+  padding: 10px; 
+  border-radius: 10px; 
+}
+
+.skills-proficiency-levels {
+  display: flex;
+  justify-content: space-between;
+  max-width: 100px; 
+}
+
+.skills-proficiency-levels h4{
+  display: flex;
+  width: 20px; 
+  height: 20px;
+  border: 3px solid #0e1111; 
+  border-radius: 50%;
+}
+
+.beginner {
+  background-color: #e1e36d;
+}
+
+.intermediate {
+  background-color: #8ee36d;
+}
+
+.advanced {
+  background-color: #1d5213;
+}
+
 
 .skills-list li {
   padding-right: 12px;
@@ -266,20 +323,19 @@ table {
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
-  background-color: #ffffff;
+  background-color: #232b2b;
 }
 
 
 th, td {
   padding: 14px;
-  border: 1px solid #cbd5e1;
   text-align: left;
   vertical-align: top;
   overflow-wrap: anywhere;
 }
 
 th {
-  background-color: #dbeafe;
+  background-color: #414a4c;
 }
 
 
@@ -426,6 +482,7 @@ body.dark .success {
 
   .brand {
     text-align: center;
+    text-decoration: none;
   }
 
   .nav-links {
