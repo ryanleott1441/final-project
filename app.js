@@ -36,8 +36,7 @@ const projects = [
 // this is the empty box in html where these are going to be drawn
 const projectContainer = document.querySelector("#project-container");
 
-
-// this function creates the projects and displays them when the page first loads
+// (FR2), no event, this function creates the projects and displays them when the page first loads
 function renderProjects(projects){
     //First need to remove all projects currently on page
     projectContainer.textContent = "";
@@ -75,6 +74,22 @@ function renderProjects(projects){
         skillsButton.type = "button";
         skillsButton.textContent = "Technical Skills";
 
+        // this will allow the project card to switch between description and technical skills
+        let showingSkills = false;
+        skillsButton.addEventListener("click", () => {
+        if (showingSkills) {
+            // Skills are showing: switches to the description
+            info.textContent = project.description;
+            skillsButton.textContent = "Technical Skills";
+            showingSkills = false;
+        } else {
+            // Description is showing: switch to skills
+            info.textContent = "Technical Skills: " + project.skills.join(", ");
+            skillsButton.textContent = "Description";
+            showingSkills = true;
+            }
+         });
+
 
         // now that everything is created we have to add it to the DOM
         card.appendChild(image);
@@ -93,7 +108,7 @@ renderProjects(projects);
 // this here will get us all of the filter buttons (web, data, and all)
 const filterButtons = document.querySelectorAll(".filter-button");
 
-// We are going to loop through each button, add a listener and do the filtering
+// (FR3) the event is click, show the matching filter button 
 filterButtons.forEach((button) => {
     button.addEventListener("click", (event) => {
 
@@ -114,7 +129,7 @@ filterButtons.forEach((button) => {
         // now we render the filtered array
         renderProjects(list);
 
-        // Remove the highlight from the all filter button
+        // Remove the highlight from every filter button
         filterButtons.forEach((b) => b.classList.remove("active"));
 
         // Highlights the button that is currently clicked
