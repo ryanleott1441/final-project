@@ -1,33 +1,52 @@
+/**
+ * FR 1 Dark Mode Toggle/Light mode toggle
+ * This function toggles the page to light mode.
+ * The page is dark by default 
+ */
+function toggleMode() {
+  document.body.classList.toggle("light");
+  if (document.body.classList.contains("light")) {
+    toggleButton.textContent = "Dark mode";
+  } else {
+    toggleButton.textContent = "Light Mode";
+  }
+}
+const toggleButton = document.querySelector("#toggle-button");
+toggleButton.addEventListener("click", toggleMode)
+
+
+
+
 // Need 4 projects with imahes of prohects, title, desc, category, and skills
 // Will need 2 from Ryan and Stephanie
 const projects = [
     {
-        title: "Project 1",
-        description: "Desc",
-        category: "Web",
-        image: "",
-        skills: ["skill1", "skill2","skill3"]
-    },
+      title: "Mortgage Payment Calculator",
+      description: "A midterm project built with Python that compares mortgage payments and total interest across different loan terms. Supports monthly and twice-monthly payments, with optional closing costs added to the loan.",
+      category: "Web",
+      image: "images/mortgage-calculator.png",
+      skills: ["Python", "Functions", "Loops"]
+    } ,
         {
-        title: "Project 1",
-        description: "Desc",
-        category: "Web",
-        image: "",
-        skills: ["skill1", "skill2","skill3"]
-    },
-        {
-        title: "Project 1",
-        description: "Desc",
+        title: "Shipment & Purchase Analysis",
+        description: "Developed SQL queries to analyze shipment and purchase records, identify high-value shipments, and convert purchase amounts into U.S. dollars. Used aggregate functions and grouping to summarize insured values and count purchases by city and store.",
         category: "Data",
-        image: "",
-        skills: ["skill1", "skill2","skill3"]
+        image: "images/sql-shipment-analysis.png",
+        skills: ["SQL"]
     },
         {
-        title: "Project 1",
-        description: "desc",
+        title: "DevSkillsSets",
+        description: "Refactored the backend for DevSkillSets, an analytics platform for tracking software engineering job market trends for a client. Deployed services using Google Cloud and Firebase storage.",
+        category: "Web",
+        image: "images/devskills-network.png",
+        skills: ["Golang", "Cloud","Backend"]
+    },
+        {
+        title: "Pobby",
+        description: "A command-line tool that displays a dashboard to help manage ports.",
         category: "Data",
-        image: "",
-        skills: ["skill1", "skill2","skill3"]
+        image: "images/pobby.png",
+        skills: ["Golang", "Cobra","OS"]
     },
 
 ];
@@ -100,6 +119,10 @@ function renderProjects(projects){
         projectContainer.appendChild(card);
     }
 }
+
+// Displays the current year in the footer
+const year = document.querySelector("#year");
+year.textContent = new Date().getFullYear();
 
 // when the page first loads it should have all 4 projects loaded
 renderProjects(projects); 

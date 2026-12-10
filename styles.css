@@ -38,7 +38,7 @@ a {
 }
 
 a:hover {
-  color: #eefcff;
+  color: #fefefe;
   text-decoration-thickness: 3px;
 }
 
@@ -231,6 +231,7 @@ Boxshadow used from https://getcssscan.com/css-box-shadow-examples - stephanie
   border: 1px solid #cbd5e1;
   border-radius: 12px;
   background-color: #ffffff;
+  color: #414a4c;
 }
 
 .project-image {
@@ -407,73 +408,47 @@ footer {
   text-align: center;
 }
 
-
-
-
-/* Dark mode - couldnt really figure this one out, needed chatGPT for help*/
-
-body.dark {
-  background-color: #0f172a;
-  color: #e2e8f0;
-}
-
-body.dark header,
-body.dark .about-card,
-body.dark .project-card,
-body.dark table {
-  background-color: #1e293b;
-}
-
-body.dark a,
-body.dark .studentprofile {
-  color: #93c5fd;
-}
-
-body.dark a:hover {
-  color: #dbeafe;
-}
-
-body.dark .button-link {
-  color: #ffffff;
-}
-
-body.dark input,
-body.dark textarea {
-  border-color: #94a3b8;
-  background-color: #0f172a;
-  color: #e2e8f0;
-}
-
-body.dark th,
-body.dark .category-tag {
-  background-color: #334155;
-  color: #e2e8f0;
-}
-
-body.dark .filter-button {
-  background-color: #1e293b;
-  color: #e2e8f0;
-}
-
-body.dark .filter-button.active,
-body.dark .filter-button:hover {
-  background-color: #1d4ed8;
-  color: #ffffff;
-}
-
-body.dark .error {
-  color: #fca5a5;
-}
-
-body.dark .success {
-  background-color: #1e293b;
-  color: #e2e8f0;
-}
-
 .hidden {
   display: none;
 }
 
+
+/* Below are the light mode changes */
+body.light {
+  background-color: #eefcff;
+  color: #0e1111;
+}
+
+body.light a {
+  color: #0e1111;
+}
+
+body.light a:hover {
+  color: #1d68d8;
+  text-decoration-thickness: 3px;
+}
+
+body.light section {
+  border-bottom-color: #cbd5e1;
+}
+
+body.light header {
+  border-bottom-color: #cbd5e1;
+}
+
+body.light table {
+  background-color: #ffffff;
+  color: #0e1111;
+}
+
+body.light th {
+  background-color: #cbd5e1;
+  color: #0e1111;
+}
+
+body.light .about-card p {
+  color: #414a4c;
+}
 
 
 
